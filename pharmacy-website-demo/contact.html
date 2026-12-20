@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Contact Us | Shanti Care Pharmacy</title>
+    <meta name="description" content="Contact our pharmacy by phone, WhatsApp, email or the enquiry form.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body data-t="Contact Us">
+    <div class="top">
+        <div class="c"><a data-tel>📞 <span data-c="phone"></span></a><a data-mail>✉️ <span data-c="email"></span></a>
+        </div>
+    </div>
+    <header>
+        <div class="c"><a class="logo" href="index.html"><img src="assets/img/logo.png" alt="" height="36"
+                    onerror="this.remove()"><span data-c="name"></span></a><button id="mb" aria-label="Menu">☰</button>
+            <nav><a href="index.html">Home</a><a href="products.html">Products</a><a href="about.html">About Us</a><a
+                    href="faq.html">FAQs</a><a href="contact.html" class="on">Contact Us</a></nav>
+        </div>
+    </header>
+    <section class="band">
+        <div class="c">
+            <h1>Contact Us</h1>
+            <p class="sub">Questions, orders or availability – we’re here to help.</p>
+        </div>
+    </section>
+    <main>
+        <section>
+            <div class="c g2">
+                <div>
+                    <h2>Get in touch</h2>
+                    <p>📍 <span data-c="address"></span></p>
+                    <p>📞 <a data-tel><span data-c="phone"></span></a></p>
+                    <p>✉️ <a data-mail><span data-c="email"></span></a></p>
+                </div>
+                <div>
+                    <h2>Send us a message</h2>
+                    <p id="ok" class="card" hidden>Thank you – your message has been sent.</p>
+                    <p id="er" class="card" hidden>Sorry, the message could not be sent. Please check the form or call
+                        us.</p>
+                    <form id="cf" method="post" action="contact.php"><label>Your Name *<input name="name"
+                                required></label><label>Phone *<input name="phone" type="tel"
+                                required></label><label>Email (optional)<input name="email"
+                                type="email"></label><label>Message *<textarea name="message" rows="5"
+                                required></textarea></label><label>Security check: what is <span id="cq"></span>?
+                            *<input name="ans" inputmode="numeric" required></label><input type="hidden" name="a"><input
+                            type="hidden" name="b"><input class="hp" name="website" tabindex="-1" autocomplete="off"
+                            aria-hidden="true">
+                        <p class="m">By sending this you agree to our <a href="privacy.html">Privacy Policy</a>. Please
+                            don’t send prescriptions or medical reports through this form.</p><button class="btn">Send
+                            Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="c">
+                <p class="eb">Find us</p>
+                <h2>Visit our store</h2>
+                <p class="sub"><span data-c="address"></span></p><iframe data-map title="Map" loading="lazy"></iframe>
+            </div>
+        </section>
+        <section class="band">
+            <div class="c">
+                <h3>Need a medicine or have a question?</h3>
+                <p>Call or WhatsApp us and we’ll check availability for you.</p><a class="btn" data-tel>Call us</a> <a
+                    class="btn g" data-wa target="_blank" rel="noopener">WhatsApp us</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="c">
+            <div class="f4">
+                <div>
+                    <h3 data-c="name"></h3>
+                    <p>Genuine medicines, eye care and healthcare products from authorised sources.</p><span
+                        class="b">Form 20 &amp; 21 Licensed</span> <span class="b">GSTIN <span
+                            data-c="gstin"></span></span>
+                </div>
+                <div>
+                    <h3>Quick Links</h3><a href="index.html">Home</a><a href="products.html">Products</a><a
+                        href="about.html">About Us</a><a href="faq.html">FAQs</a><a href="contact.html">Contact Us</a>
+                </div>
+                <div>
+                    <h3>Legal</h3><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp;
+                        Conditions</a><a href="about.html#credentials">Licences &amp; Credentials</a>
+                </div>
+                <div>
+                    <h3>Contact</h3>
+                    <p data-c="address"></p><a data-tel><span data-c="phone"></span></a><a data-mail><span
+                            data-c="email"></span></a>
+                </div>
+            </div>
+            <div class="cp">© <span id="yr"></span> <span data-c="name"></span>. All rights reserved. <a
+                    href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
+        </div>
+    </footer><a class="btn g fw" data-wa target="_blank" rel="noopener">💬 Chat with us</a>
+    <script src="assets/config.js"></script>
+    <script src="data/stock.js"></script>
+    <script src="assets/app.js"></script>
+</body>
+
+</html>
